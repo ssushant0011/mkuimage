@@ -1,6 +1,6 @@
 module github.com/u-root/mkuimage
 
-go 1.21
+go 1.23.0
 
 require (
 	github.com/dustin/go-humanize v1.0.1
@@ -11,8 +11,8 @@ require (
 	github.com/u-root/uio v0.0.0-20240209044354-b3d14b93376a
 	golang.org/x/exp v0.0.0-20240222234643-814bf88cf225
 	golang.org/x/sync v0.6.0
-	golang.org/x/sys v0.17.0
-	gopkg.in/yaml.v3 v3.0.0
+	golang.org/x/sys v0.31.0
+	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
@@ -24,11 +24,11 @@ require (
 	github.com/mdlayher/socket v0.5.0 // indirect
 	github.com/pierrec/lz4/v4 v4.1.14 // indirect
 	github.com/spf13/pflag v1.0.5 // indirect
-	github.com/ulikunitz/xz v0.5.11 // indirect
+	github.com/ulikunitz/xz v0.5.14 // indirect
 	github.com/vishvananda/netlink v1.2.1-beta.2 // indirect
 	github.com/vishvananda/netns v0.0.4 // indirect
 	golang.org/x/mod v0.15.0 // indirect
-	golang.org/x/net v0.21.0 // indirect
+	golang.org/x/net v0.38.0 // indirect
 	golang.org/x/tools v0.18.0 // indirect
 	mvdan.cc/sh/v3 v3.7.0 // indirect
 )
